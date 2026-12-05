@@ -36,6 +36,24 @@ npx skills add moneysuperai/didyouread
 
 You can also copy the folder `skills/didyouread` into `~/.claude/skills/`.
 
+## Uninstall
+
+claude.ai (web or desktop):
+
+1. Open **Plugins** in the left sidebar (older layout: **Customize > Skills**).
+2. Click **DidYouRead** to open it.
+3. Remove it. The button is named **Delete**, **Remove** or **Uninstall**, depending on your layout. It can be inside the "..." menu.
+
+Claude Code:
+
+```bash
+npx skills remove didyouread
+```
+
+If you installed it globally, add `-g` at the end of the command.
+
+The START HERE file stays in your project. Delete it yourself if you do not want it. Also remove the "0. START" line from your project instructions.
+
 ## Before and after (illustration)
 
 Before:
