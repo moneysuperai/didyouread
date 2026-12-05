@@ -26,7 +26,7 @@ After that, each new session starts with a one-line confirmation, for example `â
 2. In Claude (web or desktop app), open **Plugins** in the left sidebar. Click **Add**, click **Upload plugin**, and choose the ZIP. In the older layout, open **Customize > Skills**, click **+**, click **Create skill**, and select **Upload a skill**.
 3. Open your project, start a new chat, and type `didyouread`.
 
-If Claude does not show the skill, open **Settings > Capabilities** and turn on **Code execution and file creation** (in some layouts the name is **Create and edit files**). Claude requires this setting for skills. This skill itself runs no code. Why this setting: Claude needs it to load any skill. DidYouRead itself runs no code; it only reads your project text and writes one text file after you say OK.
+If Claude does not show the skill, open **Settings > Capabilities** and turn on **Code execution and file creation** (in some layouts the name is **Create and edit files**). Why this setting: Claude needs it to load any skill. DidYouRead itself runs no code; it only reads your project text and writes one text file after you say OK.
 
 ## Install (Claude Code)
 
