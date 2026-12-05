@@ -1,5 +1,6 @@
 # Changelog
 
-## 1.0.0 - unreleased
+## 1.0.0 - 2026-12-05
 - First public version of the DidYouRead skill.
 - README, MIT license, example START HERE file.
+- README: clearer download step (do not unzip the file).

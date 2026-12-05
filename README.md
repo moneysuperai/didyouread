@@ -22,7 +22,7 @@ After that, each new session starts with a one-line confirmation, for example `â
 
 ## Install (claude.ai, 3 steps)
 
-1. Download `didyouread.zip` from the Releases page of this repository.
+1. Open **Releases** on the right side of this page. Under **Assets**, click `didyouread.zip` to download it. Do not unzip the file. Claude reads the ZIP as it is.
 2. In Claude (web or desktop app), open **Plugins** in the left sidebar. Click **Add**, click **Upload plugin**, and choose the ZIP. In the older layout, open **Customize > Skills**, click **+**, click **Create skill**, and select **Upload a skill**.
 3. Open your project, start a new chat, and type `didyouread`.
 
