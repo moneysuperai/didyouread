@@ -1,5 +1,7 @@
 # DidYouRead
 
+[![Security: A - Skills Directory](https://www.skillsdirectory.com/api/skills/moneysuperai-didyouread/badge)](https://www.skillsdirectory.com/skills/moneysuperai-didyouread)
+
 A free, text-only skill for Claude. It makes one short START HERE file for your project, so the AI reads your rules and files at the start of every session.
 
 Made for people who use claude.ai Projects and are not developers.
