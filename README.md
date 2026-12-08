@@ -102,3 +102,8 @@ DidYouRead is an independent project. It works with Claude. It is not affiliated
 ## License
 
 MIT. See `LICENSE`.
+
+## Made by
+
+- Money Super AI: https://www.moneysuperai.com
+- X: https://x.com/moneysuperai
