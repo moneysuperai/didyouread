@@ -33,7 +33,10 @@ Goal: one short START HERE file per project, so the AI reads all rules and files
    Then give the user this exact line to paste at the TOP of the project instructions (claude.ai only; Claude cannot edit instructions):
    0. START — At the start of every session, read claude/00_START_HERE.md first and confirm in one line.
    (Use the real path where the file was saved.)
-6. REFRESH mode: read the existing file. Update sections 3 and 4 only. Keep the miss log. Show the changes. Save after OK.
+   Then give the user one test question to paste into a NEW chat in the same project, translated to the user's language: "Before you answer, list the files you read at session start and any rule or fact you could not find. Then do this task: <one real task from this project>."
+   A good reply names 00_START_HERE.md and the files from section 1. If it names none, or misses a hard rule, add one line to the miss log and refresh the file.
+   (Fill <one real task from this project> with a real, small task from the project.)
+6. REFRESH mode: read the existing file. Update sections 3 and 4 only. Keep the miss log. Show the changes. Save after OK. Then give the test question from step 5.
 
 ## Every later session
 - Read START HERE first and confirm in one line, in the project's reply language and line format.

@@ -2,6 +2,10 @@
 
 [![Security: A - Skills Directory](https://www.skillsdirectory.com/api/skills/moneysuperai-didyouread/badge)](https://www.skillsdirectory.com/skills/moneysuperai-didyouread)
 
+**Your AI forgot your rules again? DidYouRead finds duplicate and clashing rules and writes one START HERE file that Claude reads first, every session.**
+
+![Before and after: rules in three places with clashes, then one START HERE file](docs/before-after.png)
+
 A free, text-only skill for Claude. It makes one short START HERE file for your project, so the AI reads your rules and files at the start of every session.
 
 Made for people who use claude.ai Projects and are not developers.
@@ -19,6 +23,7 @@ When you type `didyouread` in a project, Claude does this:
 3. Drafts one START HERE file (under 80 lines): session start, hard rules, current state, file map, session end, miss log.
 4. Shows you the draft and waits for your OK. It saves nothing before your OK.
 5. Gives you one line to paste at the top of your project instructions.
+6. Gives you one test question for a new chat, so you can check that the AI really read the file.
 
 After that, each new session starts with a one-line confirmation, for example `✓ START HERE read`.
 
@@ -37,6 +42,13 @@ npx skills add moneysuperai/didyouread
 ```
 
 You can also copy the folder `skills/didyouread` into `~/.claude/skills/`.
+
+## Check that it worked
+
+1. After DidYouRead saves the file, it gives you one test question.
+2. Open a NEW chat in the same project and paste that question.
+3. A good reply names 00_START_HERE.md and says what it could not find.
+4. If it names no files, tell Claude. It adds the miss to the miss log and refreshes the file.
 
 ## Uninstall
 
