@@ -6,6 +6,8 @@
 
 ![Before and after: rules in three places with clashes, then one START HERE file](docs/before-after.png)
 
+**Watch the 40-second video:** https://www.youtube.com/shorts/XrNwlWmIWls
+
 A free, text-only skill for Claude. It makes one short START HERE file for your project, so the AI reads your rules and files at the start of every session.
 
 Made for people who use claude.ai Projects and are not developers.
