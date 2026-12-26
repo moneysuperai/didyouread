@@ -4,6 +4,8 @@
 
 **Your AI forgot your rules again? DidYouRead finds duplicate and clashing rules and writes one START HERE file that Claude reads first, every session.**
 
+**[⬇ Download DidYouRead for Claude (free ZIP)](https://github.com/moneysuperai/didyouread/releases/latest/download/didyouread.zip)**, then follow the [3 install steps](#install-claudeai-3-steps).
+
 ![Before and after: rules in three places with clashes, then one START HERE file](docs/before-after.png)
 
 **Watch the 40-second video:** https://www.youtube.com/shorts/XrNwlWmIWls
