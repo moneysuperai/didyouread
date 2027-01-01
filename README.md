@@ -89,6 +89,7 @@ Something does not work? Tell us:
 
 - Email: info@moneysuperai.com
 - GitHub: https://github.com/moneysuperai/didyouread/issues
+- X: https://x.com/moneysuperai
 
 Write what you typed and what Claude answered. Do not send passwords or private project files.
 
