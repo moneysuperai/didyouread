@@ -92,7 +92,7 @@ A new chat knows only what was saved. So save first.
 **Copy only this:**
 
 ```text
-Save everything important from this chat to the handoff file of this project (handoff-latest.md if there is none): what is done, decisions, new rules, open tasks and the next step. Leave out passwords and keys. Show me the text first and save it after I say OK. Then run didyouread refresh.
+Save everything important from this chat to the handoff file of this project (handoff-latest.md if there is none): what is done, decisions, new rules, open tasks and the next step. Keep everything in that file that is still true. Leave out passwords and keys. Show me the text first and save it after I say OK. Then run didyouread refresh.
 ```
 
 **Then:**

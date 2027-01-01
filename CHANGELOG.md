@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.2 - 2027-01-01
+- Changed: the handoff sentence you paste in the old chat now also tells Claude to keep everything in the handoff file that is still true.
+- Fixed: refresh adds the handoff step to the session-end section of older START HERE files and then gives you the handoff sentence.
+- The session line for "Your Claude" did not change.
+
 ## 1.2.1 - 2027-01-01
 - Fixed: an old line in one project's instructions no longer counts as the general session line, so people who update are offered the new line.
 - Changed: the new-chat test also asks which files were read, so a skipped file shows up.
