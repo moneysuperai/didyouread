@@ -79,7 +79,7 @@ After that, one habit: [save the handoff before you start a new chat](#every-tim
 ## Check that it worked
 
 1. Open a NEW chat in the same project and say hi.
-2. The first reply should confirm in one line that START HERE was read.
+2. The first reply should confirm in one line that START HERE was read. Then ask: "Which files did you read at the start?" The answer should name START HERE and the files it lists for session start.
 3. If the reply says the project has no START HERE file, do install step 3 in that project. You need this also when the project already has a handoff file. They are two different files.
 4. If the reply says nothing about START HERE, check install step 2. The line works only in chats you open after you save it.
 

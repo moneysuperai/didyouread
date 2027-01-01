@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.1 - 2027-01-01
+- Fixed: an old line in one project's instructions no longer counts as the general session line, so people who update are offered the new line.
+- Changed: the new-chat test also asks which files were read, so a skipped file shows up.
+- Fixed: refresh adds the handoff file to the session-start list when it is missing.
+- Added: in a project where Claude cannot save files, the skill tells you to add the handoff text yourself before the new chat.
+- The two texts you copy and paste did not change.
+
 ## 1.2.0 - 2027-01-01
 - Changed: one session line in your general Claude instructions now covers all projects. Before, you had to paste a line into every project.
 - Added: the skill checks that the session line is in place and says so when it is missing.
