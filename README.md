@@ -83,6 +83,15 @@ After that, one habit: [save the handoff before you start a new chat](#every-tim
 3. If the reply says the project has no START HERE file, do install step 3 in that project. You need this also when the project already has a handoff file. They are two different files.
 4. If the reply says nothing about START HERE, check install step 2. The line works only in chats you open after you save it.
 
+## Need help?
+
+Something does not work? Tell us:
+
+- Email: info@moneysuperai.com
+- GitHub: https://github.com/moneysuperai/didyouread/issues
+
+Write what you typed and what Claude answered. Do not send passwords or private project files.
+
 ## Every time, before you start a new chat
 
 A new chat knows only what was saved. So save first.
