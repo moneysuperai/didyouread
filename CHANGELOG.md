@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.2.0 - 2027-01-01
+- Changed: one session line in your general Claude instructions now covers all projects. Before, you had to paste a line into every project.
+- Added: the skill checks that the session line is in place and says so when it is missing.
+- Changed: refresh also picks up new rules and new session-start files, not only the state and the file map.
+- README: the session line is now an install step; it says that each project needs one setup; new section "Every time, before you start a new chat".
+- Added: one sentence to paste in the old chat, so Claude saves everything to a handoff file before you open a new chat.
+- Changed: after saving, the skill gives one thing at a time, not everything together.
+- README: new sections for updating from an older version and for first use in Claude Code.
+- The old "0. START" line from 1.1.0 still works.
+
 ## 1.1.0 - 2026-12-11
 - Added: after saving or refreshing, the skill gives one test question for a new chat to check that the AI read START HERE.
 - README: explains why the code execution setting is needed.
